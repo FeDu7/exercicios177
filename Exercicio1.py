@@ -1,0 +1,4 @@
+def escreva():
+    print("Olá mundo!")
+
+escreva()
